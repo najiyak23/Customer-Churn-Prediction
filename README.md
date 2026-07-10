@@ -1,4 +1,4 @@
-# Customer-Churn-Prediction
+# Customer-Churn-Prediction 
 ## 1. Business Problem
 Customer churn is a critical challenge for subscription-based businesses and financial institutions. Every churned customer reduces lifetime value (LTV) and increases acquisition costs.
 The goal of this project is to:
